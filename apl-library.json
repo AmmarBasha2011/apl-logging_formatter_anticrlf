@@ -1,0 +1,20 @@
+{
+  "name": "logging_formatter_anticrlf",
+  "package": "logging-formatter-anticrlf",
+  "version": "1.0.0",
+  "title": "مكتبة logging_formatter_anticrlf — مكتبة anticrlf للغة APL للغة APL",
+  "description": "مكتبة anticrlf للغة APL. كلمات عربية للغة APL تلف حزمة anticrlf.",
+  "entry": "logging_formatter_anticrlf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "logging-formatter-anticrlf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "logging_formatter_anticrlf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-logging_formatter_anticrlf"
+}
