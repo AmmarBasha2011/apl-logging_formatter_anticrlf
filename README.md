@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة logging_formatter_anticrlf للغة APL
 
 مكتبة anticrlf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `anticrlf`.
